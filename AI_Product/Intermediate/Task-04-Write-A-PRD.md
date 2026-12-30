@@ -15,3 +15,31 @@ Write a product requirements doc for one AI feature for a business you choose (a
 > A PRD covering users, problem, requirements, failure cases and metrics.
 
 **Activity tags** &nbsp; `document`
+---
+
+## My Submission
+
+### Product Requirements Document — Reliability Check
+
+I developed a PRD for an AI-assisted claim verification 
+feature designed for a hypothetical business consultancy,
+modeled on comparable real-world businesses.
+
+The PRD covers:
+
+- Product vision and problem statement
+- Target users and user journey
+- Functional and non-functional requirements
+- AI failure cases and safeguards
+- Acceptance criteria and success metrics
+- MVP scope and validation strategy
+
+This document builds upon my previous user research,
+product teardown, and competitor analysis. It will guide
+the development of my future standalone AI product.
+
+### Proof of Work
+
+[Product Requirements Document](https://github.com/mehek1708/AI-Product-NEXLEVR/tree/main/intermediate/quest-04-product-requirements-doc)
+
+Completed as part of the @Nexlevr AI Product Internship.
